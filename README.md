@@ -1,4 +1,4 @@
-# EC-Team-3-distributed-logging-system
+# Microservices Logging using Distributed Systems.
 
 ## Kafka-Fluentd Microservices Setup Guide
 
